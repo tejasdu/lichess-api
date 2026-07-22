@@ -1,0 +1,25 @@
+Using the Lichess API, do the following:
+
+1. List the usernames of the top 50 classical players on Lichess
+- print it out in any format that you find good, either outputting to a file or simply printing it in the terminal
+
+2. List the top CLASSICAL player's CLASSICAL rating hiistoryy for the lastt 30 days
+- You'll see that the rating history that you get from the API, may be missing entries for the last 30 days. 
+- Do the following for the output for this task:
+    - If there is a rating recorded for a day in the last 30 days, use that recording in your output
+    - If not, use the most recent recording before the day in question
+    - For example:
+        - Raw rating history from LichessAPI: [7/15: 223, 7/16: 225, 7/19: 224]
+        - Correct output should be: [7/15: 223, 7/16: 225, 7/17: 225, 7/18: 225, 7/19: 224]
+    - Give this rating history for the last 30 days from today
+
+3. Write a CSV file for the rating history (like the one in task 2) of all top 50 classical players on Lichess
+
+
+-----
+v1: just get a working solution
+v2: use classes and methods to organize your code, really think about how you're going to separate utility functions, fetching/GET requests, and etc. 
+v3: Locally cache results for fetching requests, ask AI about this.
+
+
+This will teach you about data structures like lists, dictionaries, tuples. 
