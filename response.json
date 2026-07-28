@@ -1,0 +1,529 @@
+{
+  "users": [
+    {
+      "id": "unicorn7love",
+      "username": "Unicorn7Love",
+      "perfs": {
+        "classical": {
+          "rating": 2753,
+          "progress": -12
+        }
+      },
+      "title": "IM",
+      "patron": true,
+      "patronColor": 6
+    },
+    {
+      "id": "minhnm2020",
+      "username": "minhnm2020",
+      "perfs": {
+        "classical": {
+          "rating": 2599,
+          "progress": 55
+        }
+      }
+    },
+    {
+      "id": "belyakovbogdan",
+      "username": "BelyakovBogdan",
+      "perfs": {
+        "classical": {
+          "rating": 2499,
+          "progress": -7
+        }
+      },
+      "title": "IM"
+    },
+    {
+      "id": "vlad_lazarev79",
+      "username": "Vlad_Lazarev79",
+      "perfs": {
+        "classical": {
+          "rating": 2490,
+          "progress": -20
+        }
+      }
+    },
+    {
+      "id": "mw1966",
+      "username": "MW1966",
+      "perfs": {
+        "classical": {
+          "rating": 2481,
+          "progress": 2
+        }
+      },
+      "patron": true,
+      "patronColor": 4,
+      "online": true
+    },
+    {
+      "id": "chesstheory64",
+      "username": "ChessTheory64",
+      "perfs": {
+        "classical": {
+          "rating": 2477,
+          "progress": -31
+        }
+      },
+      "title": "FM",
+      "patron": true,
+      "patronColor": 7
+    },
+    {
+      "id": "thorwald5",
+      "username": "Thorwald5",
+      "perfs": {
+        "classical": {
+          "rating": 2469,
+          "progress": 30
+        }
+      },
+      "title": "FM"
+    },
+    {
+      "id": "tem7702",
+      "username": "Tem7702",
+      "perfs": {
+        "classical": {
+          "rating": 2466,
+          "progress": 30
+        }
+      }
+    },
+    {
+      "id": "kayrosas",
+      "username": "Kayrosas",
+      "perfs": {
+        "classical": {
+          "rating": 2449,
+          "progress": 24
+        }
+      },
+      "patron": true,
+      "patronColor": 3
+    },
+    {
+      "id": "kciowa",
+      "username": "KCIOWA",
+      "perfs": {
+        "classical": {
+          "rating": 2446,
+          "progress": -17
+        }
+      }
+    },
+    {
+      "id": "ggplayer",
+      "username": "GGplayer",
+      "perfs": {
+        "classical": {
+          "rating": 2445,
+          "progress": 25
+        }
+      },
+      "title": "FM"
+    },
+    {
+      "id": "gek76",
+      "username": "gek76",
+      "perfs": {
+        "classical": {
+          "rating": 2442,
+          "progress": 8
+        }
+      }
+    },
+    {
+      "id": "alesha_kiselev",
+      "username": "alesha_kiselev",
+      "perfs": {
+        "classical": {
+          "rating": 2437,
+          "progress": 1
+        }
+      },
+      "title": "CM"
+    },
+    {
+      "id": "super_brainpower",
+      "username": "Super_BrainPower",
+      "perfs": {
+        "classical": {
+          "rating": 2428,
+          "progress": 85
+        }
+      }
+    },
+    {
+      "id": "eaglean",
+      "username": "eaglean",
+      "perfs": {
+        "classical": {
+          "rating": 2426,
+          "progress": 15
+        }
+      }
+    },
+    {
+      "id": "kinng1390",
+      "username": "kinng1390",
+      "perfs": {
+        "classical": {
+          "rating": 2417,
+          "progress": 26
+        }
+      }
+    },
+    {
+      "id": "lucascrotti",
+      "username": "lucascrotti",
+      "perfs": {
+        "classical": {
+          "rating": 2410,
+          "progress": 36
+        }
+      }
+    },
+    {
+      "id": "matviy2009",
+      "username": "Matviy2009",
+      "perfs": {
+        "classical": {
+          "rating": 2408,
+          "progress": 46
+        }
+      },
+      "title": "FM",
+      "online": true
+    },
+    {
+      "id": "truemasterme",
+      "username": "Truemasterme",
+      "perfs": {
+        "classical": {
+          "rating": 2407,
+          "progress": 13
+        }
+      },
+      "title": "FM"
+    },
+    {
+      "id": "pawneatingzombie",
+      "username": "PawnEatingZombie",
+      "perfs": {
+        "classical": {
+          "rating": 2403,
+          "progress": 5
+        }
+      },
+      "title": "NM"
+    },
+    {
+      "id": "sylvlondon",
+      "username": "sylvlondon",
+      "perfs": {
+        "classical": {
+          "rating": 2397,
+          "progress": -21
+        }
+      }
+    },
+    {
+      "id": "waltaoi",
+      "username": "waltaoi",
+      "perfs": {
+        "classical": {
+          "rating": 2394,
+          "progress": 10
+        }
+      }
+    },
+    {
+      "id": "goalden_gookie10",
+      "username": "Goalden_Gookie10",
+      "perfs": {
+        "classical": {
+          "rating": 2391,
+          "progress": 15
+        }
+      }
+    },
+    {
+      "id": "gmpridel",
+      "username": "gmpridel",
+      "perfs": {
+        "classical": {
+          "rating": 2383,
+          "progress": 60
+        }
+      }
+    },
+    {
+      "id": "ema_roma87",
+      "username": "Ema_Roma87",
+      "perfs": {
+        "classical": {
+          "rating": 2377,
+          "progress": 36
+        }
+      }
+    },
+    {
+      "id": "chessinsomniac",
+      "username": "ChessInsomniac",
+      "perfs": {
+        "classical": {
+          "rating": 2377,
+          "progress": 2
+        }
+      }
+    },
+    {
+      "id": "daaleksandrov",
+      "username": "daaleksandrov",
+      "perfs": {
+        "classical": {
+          "rating": 2376,
+          "progress": 10
+        }
+      },
+      "title": "CM",
+      "online": true
+    },
+    {
+      "id": "emandr",
+      "username": "emandr",
+      "perfs": {
+        "classical": {
+          "rating": 2374,
+          "progress": 30
+        }
+      }
+    },
+    {
+      "id": "schachstratege",
+      "username": "Schachstratege",
+      "perfs": {
+        "classical": {
+          "rating": 2364,
+          "progress": -4
+        }
+      }
+    },
+    {
+      "id": "mikevs",
+      "username": "Mikevs",
+      "perfs": {
+        "classical": {
+          "rating": 2363,
+          "progress": 52
+        }
+      }
+    },
+    {
+      "id": "namchesslab",
+      "username": "NamChessLab",
+      "perfs": {
+        "classical": {
+          "rating": 2362,
+          "progress": 3
+        }
+      }
+    },
+    {
+      "id": "sosomomo",
+      "username": "sosomomo",
+      "perfs": {
+        "classical": {
+          "rating": 2362,
+          "progress": 14
+        }
+      }
+    },
+    {
+      "id": "vincere87",
+      "username": "vincere87",
+      "perfs": {
+        "classical": {
+          "rating": 2362,
+          "progress": 2
+        }
+      }
+    },
+    {
+      "id": "cheesableplayer",
+      "username": "CheesablePlayer",
+      "perfs": {
+        "classical": {
+          "rating": 2354,
+          "progress": -7
+        }
+      },
+      "title": "NM"
+    },
+    {
+      "id": "nextgeneration-2",
+      "username": "NEXTGENERATION-2",
+      "perfs": {
+        "classical": {
+          "rating": 2354,
+          "progress": 29
+        }
+      }
+    },
+    {
+      "id": "anhhaihamvui",
+      "username": "anhhaihamvui",
+      "perfs": {
+        "classical": {
+          "rating": 2353,
+          "progress": -6
+        }
+      }
+    },
+    {
+      "id": "rajuppi",
+      "username": "rajuppi",
+      "perfs": {
+        "classical": {
+          "rating": 2352,
+          "progress": 51
+        }
+      },
+      "patron": true,
+      "patronColor": 10
+    },
+    {
+      "id": "yevhen_saliuk",
+      "username": "Yevhen_Saliuk",
+      "perfs": {
+        "classical": {
+          "rating": 2351,
+          "progress": -54
+        }
+      }
+    },
+    {
+      "id": "youse19eiqjdiwjs",
+      "username": "youse19eiqjdiwjs",
+      "perfs": {
+        "classical": {
+          "rating": 2349,
+          "progress": 1
+        }
+      }
+    },
+    {
+      "id": "vasudev9",
+      "username": "vasudev9",
+      "perfs": {
+        "classical": {
+          "rating": 2347,
+          "progress": 17
+        }
+      }
+    },
+    {
+      "id": "carokanndefenseop",
+      "username": "CaroKannDefenseOP",
+      "perfs": {
+        "classical": {
+          "rating": 2347,
+          "progress": -15
+        }
+      }
+    },
+    {
+      "id": "yuni_is_blind",
+      "username": "yuni_is_blind",
+      "perfs": {
+        "classical": {
+          "rating": 2345,
+          "progress": 25
+        }
+      }
+    },
+    {
+      "id": "bkamber",
+      "username": "bkamber",
+      "perfs": {
+        "classical": {
+          "rating": 2344,
+          "progress": 3
+        }
+      }
+    },
+    {
+      "id": "chesstrial2013",
+      "username": "chesstrial2013",
+      "perfs": {
+        "classical": {
+          "rating": 2341,
+          "progress": 34
+        }
+      }
+    },
+    {
+      "id": "joyichiro",
+      "username": "joyichiro",
+      "perfs": {
+        "classical": {
+          "rating": 2340,
+          "progress": 40
+        }
+      }
+    },
+    {
+      "id": "ice_energyteam",
+      "username": "iCe_eNerGyTeaM",
+      "perfs": {
+        "classical": {
+          "rating": 2339,
+          "progress": -8
+        }
+      }
+    },
+    {
+      "id": "jaads",
+      "username": "jaads",
+      "perfs": {
+        "classical": {
+          "rating": 2339,
+          "progress": 33
+        }
+      }
+    },
+    {
+      "id": "makayota",
+      "username": "Makayota",
+      "perfs": {
+        "classical": {
+          "rating": 2338,
+          "progress": 16
+        }
+      },
+      "online": true
+    },
+    {
+      "id": "savateyev",
+      "username": "Savateyev",
+      "perfs": {
+        "classical": {
+          "rating": 2338,
+          "progress": -2
+        }
+      }
+    },
+    {
+      "id": "quintof",
+      "username": "quintof",
+      "perfs": {
+        "classical": {
+          "rating": 2337,
+          "progress": 19
+        }
+      }
+    }
+  ]
+}
